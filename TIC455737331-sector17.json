@@ -1,0 +1,511 @@
+{
+    "project": "ORION",
+    "generated_utc": "2026-11-24T18:35:32.658912+00:00",
+    "dataset": {
+        "filename": "tess2019279210107-s0017-0000000455737331-0161-s_lc.fits",
+        "input_observations": 16982,
+        "retained_observations": 13087,
+        "removed_observations": 3895,
+        "observation_span_days": 23.310678992709654,
+        "median_original_flux": 24859.4375,
+        "phase2_observations": 13087
+    },
+    "transit_detection": {
+        "candidate_count": 5,
+        "candidates": [
+            {
+                "rank": 1,
+                "frequency": 0.1886400197772129,
+                "period": 5.301102073573874,
+                "transit_time": 1764.8037817136344,
+                "depth": 0.0003417466050468357,
+                "duration": 0.20833333333333334,
+                "power": 51.95823404393576,
+                "features": {
+                    "bls_period_days": 5.301102073573874,
+                    "bls_epoch_btjd": 1764.8037817136344,
+                    "bls_duration_hours": 5.0
+                },
+                "evidence": {
+                    "primary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1764.8037817136344,
+                            "depth_ppm": 80.29520981711615,
+                            "uncertainty_ppm": 117.94162788234341,
+                            "n_inside": 149,
+                            "n_outside": 146
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1770.1048837872083,
+                            "depth_ppm": -84.22354689241462,
+                            "uncertainty_ppm": 110.37851183752716,
+                            "n_inside": 146,
+                            "n_outside": 288
+                        },
+                        {
+                            "cycle": 3,
+                            "centre_btjd": 1780.707087934356,
+                            "depth_ppm": 689.1874564740608,
+                            "uncertainty_ppm": 103.68199467887123,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        },
+                        {
+                            "cycle": 4,
+                            "centre_btjd": 1786.00819000793,
+                            "depth_ppm": 145.54488863638414,
+                            "uncertainty_ppm": 105.86288273487288,
+                            "n_inside": 150,
+                            "n_outside": 292
+                        }
+                    ],
+                    "secondary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1767.4543327504214,
+                            "depth_ppm": 39.676204459548885,
+                            "uncertainty_ppm": 101.18352618416384,
+                            "n_inside": 150,
+                            "n_outside": 299
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1772.7554348239953,
+                            "depth_ppm": -49.14349681073294,
+                            "uncertainty_ppm": 139.84404642796895,
+                            "n_inside": 148,
+                            "n_outside": 142
+                        },
+                        {
+                            "cycle": 2,
+                            "centre_btjd": 1778.0565368975692,
+                            "depth_ppm": -98.91552755358913,
+                            "uncertainty_ppm": 126.05835917979132,
+                            "n_inside": 134,
+                            "n_outside": 229
+                        },
+                        {
+                            "cycle": 3,
+                            "centre_btjd": 1783.357638971143,
+                            "depth_ppm": 0.0,
+                            "uncertainty_ppm": 108.59748895812147,
+                            "n_inside": 149,
+                            "n_outside": 299
+                        }
+                    ],
+                    "primary_depth_ppm": 112.92004922675014,
+                    "secondary_depth_ppm": -24.57174840536647,
+                    "odd_depth_ppm": 302.4819547908231,
+                    "even_depth_ppm": 112.92004922675014,
+                    "primary_depth_consistency": 1.4826,
+                    "secondary_depth_consistency": 1.4826,
+                    "secondary_primary_ratio": -0.2176030614016555,
+                    "odd_even_relative_difference": null,
+                    "primary_coverage_ok": true,
+                    "secondary_coverage_ok": true,
+                    "odd_even_coverage_ok": false
+                }
+            },
+            {
+                "rank": 2,
+                "frequency": 0.08838165702385092,
+                "period": 11.314564963747367,
+                "transit_time": 1769.4100317136345,
+                "depth": 0.0004386763140373311,
+                "duration": 0.20833333333333334,
+                "power": 43.158107318579674,
+                "features": {
+                    "bls_period_days": 11.314564963747367,
+                    "bls_epoch_btjd": 1769.4100317136345,
+                    "bls_duration_hours": 5.0
+                },
+                "evidence": {
+                    "primary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1769.4100317136345,
+                            "depth_ppm": 190.56363151809254,
+                            "uncertainty_ppm": 116.44797179843198,
+                            "n_inside": 148,
+                            "n_outside": 287
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1780.724596677382,
+                            "depth_ppm": 702.4259524174292,
+                            "uncertainty_ppm": 102.55057330636593,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        }
+                    ],
+                    "secondary_events": [
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1786.3818791592555,
+                            "depth_ppm": -17.71680020912214,
+                            "uncertainty_ppm": 115.28244670972796,
+                            "n_inside": 149,
+                            "n_outside": 300
+                        }
+                    ],
+                    "primary_depth_ppm": 446.4947919677609,
+                    "secondary_depth_ppm": -17.71680020912214,
+                    "odd_depth_ppm": 702.4259524174292,
+                    "even_depth_ppm": 190.56363151809254,
+                    "primary_depth_consistency": null,
+                    "secondary_depth_consistency": null,
+                    "secondary_primary_ratio": null,
+                    "odd_even_relative_difference": null,
+                    "primary_coverage_ok": false,
+                    "secondary_coverage_ok": false,
+                    "odd_even_coverage_ok": false
+                }
+            },
+            {
+                "rank": 3,
+                "frequency": 0.16467769598338844,
+                "period": 6.072467762124102,
+                "transit_time": 1768.5850317136344,
+                "depth": 0.00034028293840200646,
+                "duration": 0.20833333333333334,
+                "power": 37.808936520934985,
+                "features": {
+                    "bls_period_days": 6.072467762124102,
+                    "bls_epoch_btjd": 1768.5850317136344,
+                    "bls_duration_hours": 5.0
+                },
+                "evidence": {
+                    "primary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1768.5850317136344,
+                            "depth_ppm": 220.69397688506686,
+                            "uncertainty_ppm": 108.40821222808343,
+                            "n_inside": 141,
+                            "n_outside": 294
+                        },
+                        {
+                            "cycle": 2,
+                            "centre_btjd": 1780.7299672378826,
+                            "depth_ppm": 699.4404162403156,
+                            "uncertainty_ppm": 103.5798017807118,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        },
+                        {
+                            "cycle": 3,
+                            "centre_btjd": 1786.8024350000067,
+                            "depth_ppm": 139.69166639432592,
+                            "uncertainty_ppm": 104.77713079513872,
+                            "n_inside": 150,
+                            "n_outside": 298
+                        }
+                    ],
+                    "secondary_events": [
+                        {
+                            "cycle": -1,
+                            "centre_btjd": 1765.5487978325725,
+                            "depth_ppm": -160.62970300501078,
+                            "uncertainty_ppm": 106.99490400712523,
+                            "n_inside": 138,
+                            "n_outside": 287
+                        },
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1771.6212655946965,
+                            "depth_ppm": 164.59732345103228,
+                            "uncertainty_ppm": 92.52107030095938,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1777.6937333568205,
+                            "depth_ppm": 110.26842170092088,
+                            "uncertainty_ppm": 207.7523896627139,
+                            "n_inside": 46,
+                            "n_outside": 125
+                        },
+                        {
+                            "cycle": 2,
+                            "centre_btjd": 1783.7662011189448,
+                            "depth_ppm": -67.64596443498138,
+                            "uncertainty_ppm": 98.28062714909292,
+                            "n_inside": 150,
+                            "n_outside": 298
+                        }
+                    ],
+                    "primary_depth_ppm": 220.69397688506686,
+                    "secondary_depth_ppm": 21.31122863296975,
+                    "odd_depth_ppm": 139.69166639432592,
+                    "even_depth_ppm": 460.0671965626912,
+                    "primary_depth_consistency": 0.544165396938382,
+                    "secondary_depth_consistency": 1.2710457076569952,
+                    "secondary_primary_ratio": 0.09656461374144445,
+                    "odd_even_relative_difference": null,
+                    "primary_coverage_ok": true,
+                    "secondary_coverage_ok": true,
+                    "odd_even_coverage_ok": false
+                }
+            },
+            {
+                "rank": 4,
+                "frequency": 0.11023529632381888,
+                "period": 9.071504621010638,
+                "transit_time": 1771.6433650469678,
+                "depth": 0.0003938079635534628,
+                "duration": 0.20833333333333334,
+                "power": 34.721163650343755,
+                "features": {
+                    "bls_period_days": 9.071504621010638,
+                    "bls_epoch_btjd": 1771.6433650469678,
+                    "bls_duration_hours": 5.0
+                },
+                "evidence": {
+                    "primary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1771.6433650469678,
+                            "depth_ppm": 164.95087378787244,
+                            "uncertainty_ppm": 94.07586225158474,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1780.7148696679785,
+                            "depth_ppm": 681.0165153575688,
+                            "uncertainty_ppm": 103.01044134809888,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        }
+                    ],
+                    "secondary_events": [
+                        {
+                            "cycle": -1,
+                            "centre_btjd": 1767.1076127364624,
+                            "depth_ppm": 91.01957003243565,
+                            "uncertainty_ppm": 105.5158477531723,
+                            "n_inside": 149,
+                            "n_outside": 300
+                        },
+                        {
+                            "cycle": 1,
+                            "centre_btjd": 1785.2506219784839,
+                            "depth_ppm": 66.50674668318146,
+                            "uncertainty_ppm": 108.56535531251754,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        }
+                    ],
+                    "primary_depth_ppm": 422.9836945727206,
+                    "secondary_depth_ppm": 78.76315835780855,
+                    "odd_depth_ppm": 681.0165153575688,
+                    "even_depth_ppm": 164.95087378787244,
+                    "primary_depth_consistency": null,
+                    "secondary_depth_consistency": null,
+                    "secondary_primary_ratio": null,
+                    "odd_even_relative_difference": null,
+                    "primary_coverage_ok": false,
+                    "secondary_coverage_ok": false,
+                    "odd_even_coverage_ok": false
+                }
+            },
+            {
+                "rank": 5,
+                "frequency": 0.13400592152729285,
+                "period": 7.462356801869618,
+                "transit_time": 1765.8058650469677,
+                "depth": 0.00039958493623059953,
+                "duration": 0.20833333333333334,
+                "power": 34.40767019424542,
+                "features": {
+                    "bls_period_days": 7.462356801869618,
+                    "bls_epoch_btjd": 1765.8058650469677,
+                    "bls_duration_hours": 5.0
+                },
+                "evidence": {
+                    "primary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1765.8058650469677,
+                            "depth_ppm": 263.43428426334197,
+                            "uncertainty_ppm": 98.5228198533047,
+                            "n_inside": 136,
+                            "n_outside": 279
+                        },
+                        {
+                            "cycle": 2,
+                            "centre_btjd": 1780.730578650707,
+                            "depth_ppm": 699.4404162403156,
+                            "uncertainty_ppm": 103.5798017807118,
+                            "n_inside": 150,
+                            "n_outside": 300
+                        }
+                    ],
+                    "secondary_events": [
+                        {
+                            "cycle": 0,
+                            "centre_btjd": 1769.5370434479025,
+                            "depth_ppm": 58.5715057913605,
+                            "uncertainty_ppm": 108.81436929365265,
+                            "n_inside": 146,
+                            "n_outside": 295
+                        },
+                        {
+                            "cycle": 2,
+                            "centre_btjd": 1784.4617570516418,
+                            "depth_ppm": 75.34550510257532,
+                            "uncertainty_ppm": 101.98691783134419,
+                            "n_inside": 150,
+                            "n_outside": 299
+                        }
+                    ],
+                    "primary_depth_ppm": 481.4373502518288,
+                    "secondary_depth_ppm": 66.9585054469679,
+                    "odd_depth_ppm": null,
+                    "even_depth_ppm": 481.4373502518288,
+                    "primary_depth_consistency": null,
+                    "secondary_depth_consistency": null,
+                    "secondary_primary_ratio": null,
+                    "odd_even_relative_difference": null,
+                    "primary_coverage_ok": false,
+                    "secondary_coverage_ok": false,
+                    "odd_even_coverage_ok": false
+                }
+            }
+        ]
+    },
+    "signal_vetting": {
+        "features": {
+            "bls_period_days": 5.301278488048916,
+            "bls_duration_hours": 5.0,
+            "bls_epoch_btjd": 1764.801698380301,
+            "bls_depth_ppm": 341.28804827992906,
+            "bls_power": 3.465206573987015e-05,
+            "pulsation_frequency_day": 19.47405286244647,
+            "pulsation_power": 0.001270365206730705
+        },
+        "leading_class": "delta_scuti",
+        "maximum_model_score": 0.9064053988439883,
+        "accepted": true,
+        "decision": "delta_scuti",
+        "acceptance_threshold": 0.65,
+        "class_scores": {
+            "delta_scuti": 0.9064053988439883,
+            "eclipsing_binary": 0.0005462518807430774,
+            "planet": 0.09304834927526869
+        }
+    },
+    "adaptive_experiment": {
+        "diagnostics": {
+            "correction_applied": false,
+            "components_removed": 0,
+            "initial_scatter_ppm": 849.2779245055666,
+            "final_scatter_ppm": 849.2779245055666,
+            "scatter_reduction_percent": 0.0,
+            "stopping_reason": "Spectral power below threshold",
+            "components": []
+        },
+        "physical_ranking": [
+            {
+                "rank": 1,
+                "period_days": 5.301102073573874,
+                "epoch_btjd": 1764.8037817136344,
+                "duration_hours": 5.0,
+                "power": 51.95823404393576,
+                "events": 4,
+                "coverage": 0.8,
+                "positive_fraction": 0.75,
+                "median_depth_ppm": 112.92004922675014,
+                "depth_variability": 1.5083888328411117,
+                "odd_even_difference": null,
+                "evidence_score": 0.2674307844410773,
+                "coverage_warning": false,
+                "physical_score": 32.926732666239296,
+                "physical_rank": 1
+            },
+            {
+                "rank": 3,
+                "period_days": 6.072467762124102,
+                "epoch_btjd": 1768.5850317136344,
+                "duration_hours": 5.0,
+                "power": 37.808936520934985,
+                "events": 3,
+                "coverage": 0.75,
+                "positive_fraction": 1.0,
+                "median_depth_ppm": 220.69397688506686,
+                "depth_variability": 0.5441653969387547,
+                "odd_even_difference": null,
+                "evidence_score": 0.5608372040335179,
+                "coverage_warning": false,
+                "physical_score": 29.50679738340846,
+                "physical_rank": 2
+            },
+            {
+                "rank": 2,
+                "period_days": 11.314564963747367,
+                "epoch_btjd": 1769.4100317136345,
+                "duration_hours": 5.0,
+                "power": 43.158107318579674,
+                "events": 2,
+                "coverage": 1.0,
+                "positive_fraction": 1.0,
+                "median_depth_ppm": 446.49479196773314,
+                "depth_variability": 0.8498274678871074,
+                "odd_even_difference": null,
+                "evidence_score": 0.36039397091888814,
+                "coverage_warning": true,
+                "physical_score": 29.356014496233065,
+                "physical_rank": 3
+            },
+            {
+                "rank": 4,
+                "period_days": 9.071504621010638,
+                "epoch_btjd": 1771.6433650469678,
+                "duration_hours": 5.0,
+                "power": 34.721163650343755,
+                "events": 2,
+                "coverage": 1.0,
+                "positive_fraction": 1.0,
+                "median_depth_ppm": 422.9836945726096,
+                "depth_variability": 0.9044307499421718,
+                "odd_even_difference": null,
+                "evidence_score": 0.35006086027906763,
+                "coverage_warning": true,
+                "physical_score": 23.43784203383669,
+                "physical_rank": 4
+            },
+            {
+                "rank": 5,
+                "period_days": 7.462356801869618,
+                "epoch_btjd": 1765.8058650469677,
+                "duration_hours": 5.0,
+                "power": 34.40767019424542,
+                "events": 2,
+                "coverage": 0.6666666666666666,
+                "positive_fraction": 1.0,
+                "median_depth_ppm": 481.43735025174544,
+                "depth_variability": 0.6713466362038564,
+                "odd_even_difference": null,
+                "evidence_score": 0.32568411732240116,
+                "coverage_warning": true,
+                "physical_score": 22.806850945289266,
+                "physical_rank": 5
+            }
+        ],
+        "interpretation": "Exploratory reranking, not confirmed planet identification"
+    },
+    "limitations": [
+        "BLS candidates are not confirmed planets.",
+        "Candidate rank represents BLS power.",
+        "Physical diagnostics are exploratory.",
+        "Model scores are not calibrated probabilities.",
+        "Catalogue classifications do not establish the origin of individual periodic signals.",
+        "Adaptive correction is experimentally validated only on limited data.",
+        "Physical reranking is advisory and not independently validated across stars.",
+        "CSV quality filtering depends on the quality of user-supplied observations."
+    ]
+}

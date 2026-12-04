@@ -1,0 +1,76 @@
+
+========== data\processed\adaptive_extraction\paired_recovery_summary.csv ==========
+depth_ppm,trials,baseline_top_one,adaptive_top_one,baseline_top_five,adaptive_top_five
+200.0,10,0,0,0,0
+300.0,10,0,0,0,0
+400.0,10,0,2,0,6
+550.0,10,0,10,0,10
+900.0,10,0,10,0,10
+
+========== data\processed\adaptive_extraction\preserved_oscillation\thresholded_recovery_summary.csv ==========
+depth_ppm,trials,baseline_raw,adaptive_raw,baseline_accepted,adaptive_accepted
+200.0,10,0,0,0,0
+300.0,10,0,0,0,0
+400.0,10,0,2,0,1
+550.0,10,0,10,0,9
+900.0,10,0,10,0,10
+
+========== data\processed\adaptive_extraction\preserved_oscillation\false_alarm_summary.csv ==========
+method,false_alarms,controls,false_alarm_rate,wilson_lower,wilson_upper
+baseline,6,100,0.06,0.02778574526665662,0.12476968531222507
+adaptive,6,100,0.06,0.02778574526665662,0.12476968531222507
+
+========== data\processed\adaptive_extraction\physical_verification\fresh_recovery_summary.csv ==========
+depth_ppm,baseline_raw,adaptive_raw,physical_raw,baseline_accepted,adaptive_accepted,physical_accepted,adaptive_top_five
+200,0,0,0,0,0,0,0
+300,0,0,1,0,0,0,2
+400,0,3,4,0,2,2,9
+550,0,10,10,0,10,10,10
+900,0,10,10,0,10,10,10
+
+========== data\processed\phase1_multistar\overall_recovery.csv ==========
+depth_ppm,valid_trials,top_one_count,top_one_rate,top_five_count,top_five_rate
+200,100,0,0.0,4,0.04
+300,100,6,0.06,14,0.14
+400,100,17,0.17,19,0.19
+550,100,20,0.2,23,0.23
+900,100,33,0.33,44,0.44
+
+========== data\processed\phase1_final\recovery_summary.csv ==========
+depth_ppm,method,recovered,valid_trials,failed_trials,recovery_rate,ci_lower,ci_upper
+200,raw_recovery,0,10,0,0.0,0.0,0.2775401687666166
+200,recovered_95,0,10,0,0.0,0.0,0.2775401687666166
+200,recovered_99,0,10,0,0.0,0.0,0.2775401687666166
+300,raw_recovery,1,10,0,0.1,0.01787574951572113,0.4041563854975721
+300,recovered_95,0,10,0,0.0,0.0,0.2775401687666166
+300,recovered_99,0,10,0,0.0,0.0,0.2775401687666166
+400,raw_recovery,5,10,0,0.5,0.23658959361548731,0.7634104063845126
+400,recovered_95,4,10,0,0.4,0.16817758120350967,0.6873304525498135
+400,recovered_99,4,10,0,0.4,0.16817758120350967,0.6873304525498135
+550,raw_recovery,10,10,0,1.0,0.7224598312333834,1.0
+550,recovered_95,10,10,0,1.0,0.7224598312333834,1.0
+550,recovered_99,10,10,0,1.0,0.7224598312333834,1.0
+900,raw_recovery,10,10,0,1.0,0.7224598312333834,1.0
+900,recovered_95,10,10,0,1.0,0.7224598312333834,1.0
+900,recovered_99,10,10,0,1.0,0.7224598312333834,1.0
+
+========== data\phase2\processed\fresh_validation\model_comparison.csv ==========
+model,total,correct,accuracy,macro_f1,log_loss,brier
+B_existing,29,20,0.6896551724137931,0.6592592592592593,0.665923866525668,0.4171002883692576
+E_weighted_physical,29,18,0.6206896551724138,0.6060606060606061,1.1043507649352984,0.5601494542464046
+
+========== data\phase2\processed\fresh_validation\abstention_comparison.csv ==========
+model,threshold,accepted,correct,wrong,abstained,coverage,accepted_accuracy,wilson_low,wilson_high
+B_existing,0.65,18,15,3,11,0.6206896551724138,0.8333333333333334,0.6077796189608498,0.941634231941384
+B_existing,0.7,15,12,3,14,0.5172413793103449,0.8,0.5481455128483137,0.9295245065301825
+B_existing,0.8,10,9,1,19,0.3448275862068966,0.9,0.595849973204771,0.9821237869049263
+B_existing,0.9,5,4,1,24,0.1724137931034483,0.8,0.3755346297625348,0.9637758913675682
+E_weighted_physical,0.65,21,14,7,8,0.7241379310344828,0.6666666666666666,0.4537345197425581,0.828052473949162
+E_weighted_physical,0.7,21,14,7,8,0.7241379310344828,0.6666666666666666,0.4537345197425581,0.828052473949162
+E_weighted_physical,0.8,17,13,4,12,0.5862068965517241,0.7647058823529411,0.5273820188043569,0.9044495567791965
+E_weighted_physical,0.9,8,7,1,21,0.27586206896551724,0.875,0.5291118177871563,0.9775825085499423
+
+========== data\phase2\processed\reliable_classifier\calibration\policy_performance.csv ==========
+dataset,threshold,total,accepted,correct,wrong,abstained,coverage,accepted_accuracy,accuracy_ci_low,accuracy_ci_high
+training,0.7,59,45,41,4,14,0.7627118644067796,0.9111111111111111,0.7926642466571105,0.9648888832736289
+validation,0.7,29,20,16,4,9,0.6896551724137931,0.8,0.5839825677481129,0.9193423374202
