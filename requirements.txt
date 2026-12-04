@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+astropy
+lightkurve
+streamlit>=1.35
+plotly
+scikit-learn>=1.2
+matplotlib
+astroquery
