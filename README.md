@@ -76,6 +76,6 @@ BLS ranks candidate signals, not planets. Stellar variability, instrumental effe
 
 The included FITS is TESS SPOC data distributed by the Mikulski Archive for Space Telescopes (MAST). The workstation builds on Lightkurve, Astropy, SciPy, NumPy, pandas, scikit-learn, Plotly and Streamlit.
 
-Development used AI-assisted coding and debugging, including substantial code generation. I designed the experiments, made the major decisions in running the pilot tests across different stars, and interpreted the results of the weak-signal injection tests.
+Development used AI-assisted coding and debugging. I designed the experiments, made the major decisions in running the pilot tests across different stars, and interpreted the results of the weak-signal injection tests.
 
 See [data and reproduction notes](reproducibility.md).
